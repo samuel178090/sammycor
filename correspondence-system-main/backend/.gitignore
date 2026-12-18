@@ -1,0 +1,6 @@
+node_modules/
+# public/actions_attachments
+actions_attachments/
+.env
+hashpass.js
+npm-install-backend.log
